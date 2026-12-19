@@ -2,9 +2,9 @@
 
 ## Teams
 
-The Code Club ran as five teams. Four of their entries are in this repository:
+The Code Club ran as five teams. Their entries are in this repository:
 
-- **Aqua Avengers**: their entry is not in this repository yet.
+- **Aqua Avengers**: "Water Rescue", a Scratch game where you catch the rain and fix the leaks before the school tank runs dry. Files in `competitions/code-club/aqua-avengers/`.
 - **Hala Madrid**: "Water saver", a clicker game where you save water for points against the flooder bucket before the road floods. Files in `competitions/code-club/hala-madrid/`.
 - **The Unknown Heroes**: three mini-games in one entry, surfing to collect the trash in the ocean, catching the trash before it falls in the water, and fixing the leaks in a neighbourhood house. Files in `competitions/code-club/the-unknown-heroes/`.
 - **Akinater**: "By a help of Akinater", the ocean is too dirty for one girl to clean alone, so the genie in the lamp she finds grants the three wishes that clean it. Files in `competitions/code-club/akinater/`.
@@ -69,10 +69,11 @@ Head of Artificial Intelligence from December 2024 to June 2025: planning the AI
 
 The British Council leads Code Club in Egypt. The theme that year was "Water Conservation Heroes": projects built in Scratch, in teams of three to five students, three to five minutes long. Each team chose one idea, split the work between leader, storyboard, art and Scratch code, and presented it at the end.
 
-The entries from four of them are kept here:
+The entries kept here:
 
 | Team | The idea | Deck |
 | --- | --- | --- |
+| Aqua Avengers | "Water Rescue": catch the rain and fix the leaks before the school tank runs dry, across three levels | [PDF](<competitions/code-club/aqua-avengers/Aqua Avengers.pdf>) · [PPTX](<competitions/code-club/aqua-avengers/Aqua Avengers.pptx>) |
 | Akinater | "By a help of Akinater": the ocean is too dirty for one girl to clean alone, so the genie in the lamp she finds grants the three wishes that clean it | [PDF](<competitions/code-club/akinater/Akinater.pdf>) · [PPTX](<competitions/code-club/akinater/Akinater.pptx>) |
 | Hala Madrid | "Water saver": save water for points against the flooder bucket before the road floods | [PDF](<competitions/code-club/hala-madrid/Water saver.pdf>) · [PPTX](<competitions/code-club/hala-madrid/Water saver.pptx>) |
 | The Unknown Heroes | Three mini-games in one entry: surf and collect the trash in the ocean, catch the trash before it falls in the water, and fix the leaks in a neighbourhood house | [PDF](<competitions/code-club/the-unknown-heroes/The Unknown Heroes.pdf>) · [PPTX](<competitions/code-club/the-unknown-heroes/The Unknown Heroes.pptx>) |
