@@ -7,8 +7,8 @@ The Code Club ran as five teams. Four of their entries are in this repository:
 - **Aqua Avengers**: their entry is not in this repository yet.
 - **Hala Madrid**: "Water saver", a clicker game where you save water for points against the flooder bucket before the road floods. Files in `competitions/code-club/hala-madrid/`.
 - **The Unknown Heroes**: three mini-games in one entry, surfing to collect the trash in the ocean, catching the trash before it falls in the water, and fixing the leaks in a neighbourhood house. Files in `competitions/code-club/the-unknown-heroes/`.
-- **Team 1**: "By a help of Akinater", the ocean is too dirty for one girl to clean alone, so the genie in the lamp she finds grants the three wishes that clean it. Files in `competitions/code-club/team1/`.
-- **Team 4**: "Conserve our water", a research deck on the two threats to water, pollution and water scarcity, and what can be done about each. Files in `competitions/code-club/team4/`.
+- **Akinater**: "By a help of Akinater", the ocean is too dirty for one girl to clean alone, so the genie in the lamp she finds grants the three wishes that clean it. Files in `competitions/code-club/akinater/`.
+- **Water Keepers**: "Conserve our water", a research deck on the two threats to water, pollution and water scarcity, and what can be done about each. Files in `competitions/code-club/water-keepers/`.
 
 ## About
 
@@ -37,7 +37,7 @@ Head of Artificial Intelligence from December 2024 to June 2025: planning the AI
 - **Curricula:** American and British, taught with the same material.
 - **Teaching:** Python and AI foundations first, then project work. The older classes built their own Python games; the younger ones worked in Scratch.
 - **Competitions:** the British Council Code Club, and the school's own Code Challenge Championship across the Scratch, Python and AI tracks.
-- **Code Club:** 25 students across 5 teams: Aqua Avengers, Hala Madrid, The Unknown Heroes, Team 1 and Team 4.
+- **Code Club:** 25 students across 5 teams: Aqua Avengers, Hala Madrid, The Unknown Heroes, Akinater and Water Keepers.
 
 ## What I built
 
@@ -73,10 +73,10 @@ The entries from four of them are kept here:
 
 | Team | The idea | Deck |
 | --- | --- | --- |
-| Team 1 | "By a help of Akinater": the ocean is too dirty for one girl to clean alone, so the genie in the lamp she finds grants the three wishes that clean it | [PDF](<competitions/code-club/team1/Presentation (1).pdf>) · [PPTX](<competitions/code-club/team1/Presentation (1).pptx>) |
+| Akinater | "By a help of Akinater": the ocean is too dirty for one girl to clean alone, so the genie in the lamp she finds grants the three wishes that clean it | [PDF](<competitions/code-club/akinater/Akinater.pdf>) · [PPTX](<competitions/code-club/akinater/Akinater.pptx>) |
 | Hala Madrid | "Water saver": save water for points against the flooder bucket before the road floods | [PDF](<competitions/code-club/hala-madrid/Water saver.pdf>) · [PPTX](<competitions/code-club/hala-madrid/Water saver.pptx>) |
 | The Unknown Heroes | Three mini-games in one entry: surf and collect the trash in the ocean, catch the trash before it falls in the water, and fix the leaks in a neighbourhood house | [PDF](<competitions/code-club/the-unknown-heroes/The Unknown Heroes.pdf>) · [PPTX](<competitions/code-club/the-unknown-heroes/The Unknown Heroes.pptx>) |
-| Team 4 | "Conserve our water": a research deck on the two threats to water, pollution and water scarcity, and what can be done about each | [PDF](<competitions/code-club/team4/Protect our water.pdf>) |
+| Water Keepers | "Conserve our water": a research deck on the two threats to water, pollution and water scarcity, and what can be done about each | [PDF](<competitions/code-club/water-keepers/Protect our water.pdf>) |
 
 The team folders that have one also keep the Scratch project file (`.sb3`) the team built its game in.
 
