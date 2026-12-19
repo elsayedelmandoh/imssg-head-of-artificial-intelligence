@@ -1,6 +1,6 @@
 # IMSSG
 
-Classroom material from the AI program at International Modern School Sayed Galal (IMSSG), Cairo: the curriculum I taught, the competition the students entered, and the games and notebook the classes worked from.
+Classroom material from the AI program I ran as Head of Artificial Intelligence at International Modern School Sayed Galal (IMSSG) in Cairo: the curriculum I taught, the Code Club competition entries, the school's championship rulebooks, and the Python games and class notebook the students worked from.
 
 ## Table of contents
 
@@ -23,7 +23,7 @@ Head of Artificial Intelligence from December 2024 to June 2025: planning the AI
 - **Curricula:** American and British, taught with the same material.
 - **Teaching:** Python and AI foundations first, then project work. The older classes built their own Python games; the younger ones worked in Scratch.
 - **Competitions:** the British Council Code Club, and the school's own Code Challenge Championship across the Scratch, Python and AI tracks.
-- **Code Club:** 25 students across 5 teams.
+- **Code Club:** 25 students across 5 teams: Aqua Avengers, Hala Madrid, The Unknown Heros, Team 1 and Team 4.
 
 ## What I built
 
@@ -55,7 +55,7 @@ Head of Artificial Intelligence from December 2024 to June 2025: planning the AI
 
 The British Council leads Code Club in Egypt. The theme that year was "Water Conservation Heroes": projects built in Scratch, in teams of three to five students, three to five minutes long. Each team chose one idea, split the work between leader, storyboard, art and Scratch code, and presented it at the end.
 
-The four entries kept here:
+The entries from four of them are kept here:
 
 | Team | The idea | Deck |
 | --- | --- | --- |
