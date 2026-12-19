@@ -1,36 +1,33 @@
 # IMSSG
 
-Classroom material from the AI program at International Modern School Sayed Galal (IMSSG), Cairo.
+Classroom material from the AI program at International Modern School Sayed Galal (IMSSG), Cairo: the curriculum I taught, the competition the students entered, and the games and notebook the classes worked from.
 
-I ran the program as Head of Artificial Intelligence from December 2024 to June 2025: planning the AI curriculum and how it joined the school's technology program, teaching it across primary, middle and high school, and running the competition teams.
+## Table of contents
 
-What is in here is the material as it was used in class: the competition entries students built, the Python games they programmed, and the scoring notebook that ran the quiz sessions.
+- [The role](#the-role)
+- [The program](#the-program)
+- [What I built](#what-i-built)
+- [What the students made](#what-the-students-made)
+- [How the repository is organised](#how-the-repository-is-organised)
+- [Running the games](#running-the-games)
+- [Opening the material](#opening-the-material)
+- [Author](#author)
+
+## The role
+
+Head of Artificial Intelligence from December 2024 to June 2025: planning the AI curriculum and how it joined the school's technology program, teaching it across primary, middle and high school, and running the competition teams.
 
 ## The program
 
 - **Students:** about 200 across 8 classes, roughly 25 per class, from Year 5 to Grade 10.
 - **Curricula:** American and British, taught with the same material.
 - **Teaching:** Python and AI foundations first, then project work. The older classes built their own Python games; the younger ones worked in Scratch.
-- **Competitions:** the British Council Code Club competition, and the school's Code Challenge Championship across Scratch, Python and AI tracks.
+- **Competitions:** the British Council Code Club, and the school's own Code Challenge Championship across the Scratch, Python and AI tracks.
+- **Code Club:** 25 students across 5 teams.
 
-## Repository map
+## What I built
 
-| Path | What it holds |
-| --- | --- |
-| `Competitions/Code Club Competition` | The Code Club teams' entries: Scratch project files (`.sb3`), the presentation deck each team made, the school's project guide, and a research PDF on water pollution and scarcity |
-| `Competitions/code challenge championship` | The 2025 rulebooks for the internal championship: general rules plus the AI, Python and KidCoder track rules |
-| `Projects/game0` | Falling-stars game, first version: one file, every section commented for teaching |
-| `Projects/game1` | Falling-stars game, second version: bombs, particles, shield and slow-time power-ups, high score saved to a file |
-| `Projects/game2` | Falling-stars game, third version: rebuilt with classes, full-screen |
-| `Projects/teams_uno_game.ipynb` | The class notebook: team rosters for each class and the Uno card rules used to run quiz sessions |
-
-## Code Club: Water Conservation Heroes
-
-The British Council leads Code Club in Egypt. The competition theme that year was "Water Conservation Heroes": projects built in Scratch, in teams of three to five students, three to five minutes long.
-
-I trained 25 students in 5 teams for it. Each team chose one idea, split the work between leader, storyboard, art and Scratch code, and presented it at the end. The team folders hold their Scratch files and their decks, including a water-saver game, an ocean-cleanup story, and a research write-up on water pollution and scarcity.
-
-`Scratch Projects.pptx` is the deck the project patterns were taught from, five of them:
+**The curriculum.** `curriculum/` holds the deck the Scratch project patterns were taught from ([PDF](<curriculum/Scratch Projects.pdf>) · [PPTX](<curriculum/Scratch Projects.pptx>)), five patterns in all:
 
 | Project | What the students build |
 | --- | --- |
@@ -40,11 +37,9 @@ I trained 25 students in 5 teams for it. Each team chose one idea, split the wor
 | Rainwater collector | Simulation: drag buckets and tanks to catch falling rain before it is wasted |
 | Water cycle adventure | Interactive water cycle: evaporation, condensation, precipitation, collection |
 
-`Project_name_class_name.pptx` is the blank deck teams filled in for their own entry: team name, who does what, the problem they picked, and their solution.
+`competitions/code-club/Project_name_class_name.pptx` is the blank deck teams filled in for their own entry: team name, who does what, the problem they picked, and their solution.
 
-## Python game projects
-
-The three `Projects/game*` folders are the same game in three stages, the way it was built up in class.
+**The Python progression.** `projects/game0`, `projects/game1` and `projects/game2` are the same falling-stars game in three stages, the way it was built up in class:
 
 | Version | What it adds |
 | --- | --- |
@@ -52,27 +47,52 @@ The three `Projects/game*` folders are the same game in three stages, the way it
 | `game1` | Bombs to avoid, explosion particles, shield and slow-time power-ups, and a high score kept in `highscore.txt` |
 | `game2` | The same game written with classes, full-screen, with the high score loaded and saved |
 
-Run one with:
+**The championship.** `competitions/championship/` holds the four 2025 rulebooks for the school's Code Challenge Championship: the general rules, and the AI, Python and KidCoder track rules.
+
+**The class notebook.** `projects/teams_uno_game.ipynb` ran the quiz sessions: the team rosters for each class, from Year 5 to Grade 10, and the Uno card rules that turn a quiz into a game. Each team holds one Skip, one Reverse and one Draw Two card per session, points move between teams depending on how a question goes, and the team with the most points by the end of the week takes the Wild Card.
+
+## What the students made
+
+The British Council leads Code Club in Egypt. The theme that year was "Water Conservation Heroes": projects built in Scratch, in teams of three to five students, three to five minutes long. Each team chose one idea, split the work between leader, storyboard, art and Scratch code, and presented it at the end.
+
+The four entries kept here:
+
+| Team | The idea | Deck |
+| --- | --- | --- |
+| Team 1 | "By a help of Akinater": the ocean is too dirty for one girl to clean alone, so the genie in the lamp she finds grants the three wishes that clean it | [PDF](<competitions/code-club/team1/Presentation (1).pdf>) · [PPTX](<competitions/code-club/team1/Presentation (1).pptx>) |
+| Hala Madrid | "Water saver": save water for points against the flooder bucket before the road floods | [PDF](<competitions/code-club/hala-madrid/Water saver.pdf>) · [PPTX](<competitions/code-club/hala-madrid/Water saver.pptx>) |
+| The Unknown Heros | Three mini-games in one entry: surf and collect the trash in the ocean, catch the trash before it falls in the water, and fix the leaks in a neighbourhood house | [PDF](<competitions/code-club/the-unknown-heros/The Unknown Heros.pdf>) · [PPTX](<competitions/code-club/the-unknown-heros/The Unknown Heros.pptx>) |
+| Team 4 | "Conserve our water": a research deck on the two threats to water, pollution and water scarcity, and what can be done about each | [PDF](<competitions/code-club/team4/Protect our water.pdf>) |
+
+The team folders that have one also keep the Scratch project file (`.sb3`) the team built its game in.
+
+## How the repository is organised
+
+| Path | What it holds |
+| --- | --- |
+| `curriculum/` | The deck the Scratch project patterns were taught from, as `.pptx` and as a `.pdf` copy |
+| `competitions/code-club/` | The team entries: one folder per team with its deck and, where there is one, its Scratch file, plus the blank entry template |
+| `competitions/championship/` | The four 2025 rulebooks for the school's championship |
+| `projects/` | The falling-stars game in three stages, and the class notebook |
+| `README.md` | This file |
+
+## Running the games
 
 ```bash
 python -m pip install pygame
-python Projects/game0/game.py
+python projects/game0/game.py
 ```
 
 `game1` and `game2` read and write `highscore.txt` in the working directory.
-
-## Class notebook
-
-`Projects/teams_uno_game.ipynb` is the notebook used to run quiz sessions: the team rosters for each class, from Year 5 to Grade 10, and the Uno card rules that turn a quiz into a game. Each team holds one Skip, one Reverse and one Draw Two card per session, points move between teams depending on how a question goes, and the team with the most points by the end of the week takes the Wild Card.
 
 ## Opening the material
 
 - `.sb3` files open in Scratch (scratch.mit.edu or the offline editor).
 - `.pptx` files are the team and program decks.
-- `.pdf` files are the championship rulebooks and the students' research write-up.
+- `.pdf` copies of the decks open inline on GitHub.
 - `.ipynb` opens in Jupyter or Colab.
 
 ## Author
 
-Elsayed Elmandoh, AI engineer
+Elsayed Elmandoh, NLP/LLM Engineer
 [elsayedelmandoh.github.io](https://elsayedelmandoh.github.io/)
