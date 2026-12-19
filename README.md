@@ -1,9 +1,23 @@
 # IMSSG
 
+## Teams
+
+The Code Club ran as five teams. Four of their entries are in this repository:
+
+- **Aqua Avengers**: their entry is not in this repository yet.
+- **Hala Madrid**: "Water saver", a clicker game where you save water for points against the flooder bucket before the road floods. Files in `competitions/code-club/hala-madrid/`.
+- **The Unknown Heros**: three mini-games in one entry, surfing to collect the trash in the ocean, catching the trash before it falls in the water, and fixing the leaks in a neighbourhood house. Files in `competitions/code-club/the-unknown-heros/`.
+- **Team 1**: "By a help of Akinater", the ocean is too dirty for one girl to clean alone, so the genie in the lamp she finds grants the three wishes that clean it. Files in `competitions/code-club/team1/`.
+- **Team 4**: "Conserve our water", a research deck on the two threats to water, pollution and water scarcity, and what can be done about each. Files in `competitions/code-club/team4/`.
+
+## About
+
 Classroom material from the AI program I ran as Head of Artificial Intelligence at International Modern School Sayed Galal (IMSSG) in Cairo: the curriculum I taught, the Code Club competition entries, the school's championship rulebooks, and the Python games and class notebook the students worked from.
 
 ## Table of contents
 
+- [Teams](#teams)
+- [About](#about)
 - [The role](#the-role)
 - [The program](#the-program)
 - [What I built](#what-i-built)
